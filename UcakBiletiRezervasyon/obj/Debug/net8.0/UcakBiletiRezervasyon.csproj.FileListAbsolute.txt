@@ -1,0 +1,14 @@
+/Users/imenelinat/Desktop/UcakBiletiRezervasyon/bin/Debug/net8.0/UcakBiletiRezervasyon
+/Users/imenelinat/Desktop/UcakBiletiRezervasyon/bin/Debug/net8.0/UcakBiletiRezervasyon.deps.json
+/Users/imenelinat/Desktop/UcakBiletiRezervasyon/bin/Debug/net8.0/UcakBiletiRezervasyon.runtimeconfig.json
+/Users/imenelinat/Desktop/UcakBiletiRezervasyon/bin/Debug/net8.0/UcakBiletiRezervasyon.dll
+/Users/imenelinat/Desktop/UcakBiletiRezervasyon/bin/Debug/net8.0/UcakBiletiRezervasyon.pdb
+/Users/imenelinat/Desktop/UcakBiletiRezervasyon/obj/Debug/net8.0/UcakBiletiRezervasyon.GeneratedMSBuildEditorConfig.editorconfig
+/Users/imenelinat/Desktop/UcakBiletiRezervasyon/obj/Debug/net8.0/UcakBiletiRezervasyon.AssemblyInfoInputs.cache
+/Users/imenelinat/Desktop/UcakBiletiRezervasyon/obj/Debug/net8.0/UcakBiletiRezervasyon.AssemblyInfo.cs
+/Users/imenelinat/Desktop/UcakBiletiRezervasyon/obj/Debug/net8.0/UcakBiletiRezervasyon.csproj.CoreCompileInputs.cache
+/Users/imenelinat/Desktop/UcakBiletiRezervasyon/obj/Debug/net8.0/UcakBiletiRezervasyon.dll
+/Users/imenelinat/Desktop/UcakBiletiRezervasyon/obj/Debug/net8.0/refint/UcakBiletiRezervasyon.dll
+/Users/imenelinat/Desktop/UcakBiletiRezervasyon/obj/Debug/net8.0/UcakBiletiRezervasyon.pdb
+/Users/imenelinat/Desktop/UcakBiletiRezervasyon/obj/Debug/net8.0/UcakBiletiRezervasyon.genruntimeconfig.cache
+/Users/imenelinat/Desktop/UcakBiletiRezervasyon/obj/Debug/net8.0/ref/UcakBiletiRezervasyon.dll
